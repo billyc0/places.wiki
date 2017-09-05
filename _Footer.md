@@ -1,1 +1,1 @@
-*This GitHub repository is maintained by Billy Chandler
+*This GitHub repository is maintained by Billy Chandler*
